@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\source\\repos\\lab5.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82ECC2E2-43F8-81CF-E8F7-83A9BFB022B0}|UnitTestLab5.1\\UnitTestLab5.1.vcxproj|C:\\Users\\Dell\\source\\repos\\lab5.1\\UnitTestLab5.1\\UnitTestLab5.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{82ECC2E2-43F8-81CF-E8F7-83A9BFB022B0}|UnitTestLab5.1\\UnitTestLab5.1.vcxproj|solutionrelative:UnitTestLab5.1\\UnitTestLab5.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D777BD35-5A2E-4CAD-BEC4-C8E389811773}|lab5.1\\lab5.1.vcxproj|C:\\Users\\Dell\\source\\repos\\lab5.1\\lab5.1\\lab5.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D777BD35-5A2E-4CAD-BEC4-C8E389811773}|lab5.1\\lab5.1.vcxproj|solutionrelative:lab5.1\\lab5.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 215,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTestLab5.1.cpp",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\lab5.1\\UnitTestLab5.1\\UnitTestLab5.1.cpp",
+              "RelativeDocumentMoniker": "UnitTestLab5.1\\UnitTestLab5.1.cpp",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\lab5.1\\UnitTestLab5.1\\UnitTestLab5.1.cpp",
+              "RelativeToolTip": "UnitTestLab5.1\\UnitTestLab5.1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-07T17:44:56.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab5.1.cpp",
+              "DocumentMoniker": "C:\\Users\\Dell\\source\\repos\\lab5.1\\lab5.1\\lab5.1.cpp",
+              "RelativeDocumentMoniker": "lab5.1\\lab5.1.cpp",
+              "ToolTip": "C:\\Users\\Dell\\source\\repos\\lab5.1\\lab5.1\\lab5.1.cpp",
+              "RelativeToolTip": "lab5.1\\lab5.1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-07T17:44:08.324Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
